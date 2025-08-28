@@ -1,0 +1,26 @@
+h1 {color:steelblue;font-size:62px;}
+h2 {color:rosybrown;}
+p {color:sandybrown;}
+body {background-color: powderblue;}
+.div1{
+color:aliceblue;
+background-color: cadetblue;
+font-size:62px;
+width: 300px; /* this is responsive to browser */
+height: 200px;
+margin: 25px;
+padding: 10px;
+border: 10px solid white;
+border-radius: 25px;
+}
+.div2{
+color:aliceblue;
+background-color: rosybrown;
+font-size:62px;
+width: 200px;
+height: 200px;
+margin: 25px;
+padding: 10px;
+border : 10px solid white;
+border-radius: 25px;
+}
